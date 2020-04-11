@@ -1,5 +1,5 @@
-# Misc. project I
-## DNB library project
+## Project.I.
+### DNB library project
 Pet project for a colleague who volunteered at a German Language School. They have a small in-house library of German books. Years before, someone had created a simple mySQL db to record book titles with a basic check-out system.
 They wanted a modern web OPAC & checkout solution for the students. It had to be easy to administer by a non-tech b/c no resources. How to transform messy homegrown bibs with only title & author info, plus some pub dates,
 entered haphazardly in EN and/or DE by hand with many mistakes and some character encoding issues to boot?
